@@ -1,8 +1,8 @@
 ---
-title: 'Building AI-Powered Dispatch Workflows with MCP: Automation, Approvals, and
-  Exception Handling'
-link: https://nextbillion.ai/blog/ai-powered-dispatch-workflows-mcp
-published: '2026-11-17'
+title: 'Best MCP Servers for Logistics, Mapping, and Geospatial Data Integrations:
+  An Evaluation Guide'
+link: https://nextbillion.ai/blog/best-mcp-servers-logistics-mapping-geospatial-integrations
+published: '2026-11-25'
 provider: nextbillion-ai
 repo: https://github.com/api-evangelist/nextbillion-ai
 domain: nextbillion.ai
